@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 
-const API_URL = "https://full-stack-development-lab.onrender.com";
+const API_URL = "https://full-stack-development-programs-8.onrender.com";
 
 function AddEditForm() {
   const { id } = useParams();
@@ -26,7 +26,7 @@ function AddEditForm() {
     const method = id ? "PUT" : "POST";
     const url = id
       ? `${API_URL}/api/v1/posts/${id}`
-      : "${API_URL}/api/v1/posts";
+      : `${API_URL}/api/v1/posts`;
     await fetch(url, {
       method,
       headers: {
